@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Utility Hub - Door & Accessory Calculator</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+html, body { height: 100%; margin: 0; }
+</style>
+</head>
+
+<body class="bg-gray-100 h-screen flex flex-col">
+
+<div id="nav-container"></div>
+
+<div class="flex-1 p-6 overflow-y-auto max-w-6xl mx-auto w-full flex flex-col">
+    <div class="flex justify-between items-center mb-6">
+        <h2 class="text-2xl font-bold text-gray-800">
+            Door & Accessory Electrical Calculator
+        </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Left Column: Inputs & Accessories -->
+        <div class="flex flex-col gap-6">
+            <!-- Door Selection -->
+            <div class="bg-white p-5 rounded-xl shadow border border-gray-200">
+                <label class="block font-bold text-sm text-gray-800 mb-2">Select Door Model</label>
+                <select id="doorSelect" onchange="calculateDoorElectrical()" class="w-full border rounded p-2.5 text-sm bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="">-- Choose a Door --</option>
+                </select>
+            </div>
+
+            <!-- Accessories Container -->
+            <div class="bg-white p-5 rounded-xl shadow border border-gray-200 flex-1">
+                <h3 class="font-bold text-sm text-gray-800 mb-3">Select Accessories & Quantities</h3>
+                <div id="accessoriesContainer" class="space-y-3">
+                    <p class="text-xs text-gray-400">Loading accessories...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Total Load & Door Specs / Running Summary -->
+        <div class="flex flex-col gap-6">
+            <!-- Total Load Display -->
+            <div class="bg-gray-900 text-white p-6 rounded-xl shadow">
+                <h3 class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">Total Calculated Electrical Load</h3>
+                <div class="flex items-baseline gap-2 mb-2">
+                    <span id="totalAmpsDisplay" class="text-4xl font-extrabold text-green-400">0.00</span>
+                    <span class="text-lg font-bold text-gray-300">Amps</span>
+                </div>
+                <p class="text-xs text-gray-400">Sum of base door draw + selected accessory options.</p>
+            </div>
+
+            <!-- Door Details & Running Summary Card (Moved Here) -->
+            <div id="doorDetailsCard" class="bg-white p-5 rounded-xl shadow border border-gray-200 hidden">
+                <h3 class="font-bold text-xs uppercase tracking-wide text-gray-400 mb-3">Selected Door Specs</h3>
+                <div class="flex justify-between text-sm mb-1">
+                    <span class="text-gray-600">Base Draw:</span>
+                    <span id="baseAmpsDisplay" class="font-semibold text-gray-800">0 A</span>
+                </div>
+                <div class="flex justify-between text-sm mb-3">
+                    <span class="text-gray-600">Temperature Type:</span>
+                    <span id="tempTypeDisplay" class="font-semibold text-gray-800">Freezer</span>
+                </div>
+
+                <div class="border-t pt-3 mt-3">
+                    <h4 class="font-semibold text-xs text-gray-400 uppercase mb-2">Selected Accessories</h4>
+                    <div id="selectedAccessoriesSummary" class="space-y-1">
+                        <p class="text-xs text-gray-400 italic">No accessories selected</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="doors.js"></script>
+<script src="nav.js"></script>
+<script>setActiveNav('door-calc.html');</script>
+<script src="app.js"></script>
+</body>
+</html>

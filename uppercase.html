@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Utility Hub - Uppercase Tool</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+html, body { height: 100%; margin: 0; }
+textarea { resize: none; }
+</style>
+</head>
+
+<body class="bg-gray-100 h-screen flex flex-col">
+
+<!-- NAVBAR CONTAINER -->
+<div id="nav-container"></div>
+
+<!-- ================= UPPERCASE TOOL ================= -->
+<div id="uppercaseTool" class="flex flex-1 p-4 gap-4">
+    <div class="flex flex-col w-1/2">
+        <div class="flex justify-between mb-2">
+            <h2 class="font-bold">Input</h2>
+            <button onclick="pasteClipboard()" class="bg-blue-600 text-white px-3 py-1 rounded">Paste</button>
+        </div>
+        <textarea id="upperInput" class="flex-1 border rounded p-3" placeholder="Paste text here..."></textarea>
+    </div>
+    <div class="flex flex-col w-1/2">
+        <div class="flex justify-between mb-2">
+            <h2 class="font-bold">Output</h2>
+            <div class="space-x-2">
+                <button onclick="copyUppercase()" class="bg-green-600 text-white px-3 py-1 rounded">Copy</button>
+                <button onclick="clearUppercase()" class="bg-red-600 text-white px-3 py-1 rounded">Clear</button>
+            </div>
+        </div>
+        <textarea id="upperOutput" readonly class="flex-1 border rounded p-3 bg-white"></textarea>
+    </div>
+</div>
+
+<!-- Load Shared Navigation and Original Scripts -->
+<script src="nav.js"></script>
+<script>setActiveNav('uppercase.html');</script>
+<script src="app.js"></script>
+
+</body>
+</html>

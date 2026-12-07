@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Utility Hub - Quick Notes & References</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+html, body { height: 100%; margin: 0; }
+textarea { resize: none; }
+</style>
+</head>
+
+<body class="bg-gray-100 h-screen flex flex-col">
+
+<div id="nav-container"></div>
+
+<div class="flex-1 p-6 overflow-y-auto max-w-7xl mx-auto w-full">
+    <div class="flex justify-between items-center mb-6">
+        <h2 class="text-2xl font-bold text-gray-800">Notes & References</h2>
+        <button onclick="addNewNote()" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded font-medium">
+            + Add New Reference
+        </button>
+    </div>
+
+    <!-- Grid Container for Notes -->
+    <div id="notesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Notes will be populated dynamically -->
+    </div>
+</div>
+
+<script src="nav.js"></script>
+<script>setActiveNav('notes.html');</script>
+<script src="app.js"></script>
+</body>
+</html>
