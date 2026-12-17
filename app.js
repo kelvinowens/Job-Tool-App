@@ -265,12 +265,6 @@ function populateCalculatorUI() {
                     }else if (tempTypeLower.includes('common')) {
                         opt.style.backgroundColor = '#ff0000'; // Red for Common
                     }
-
-                    else if (modelLower.includes('EDP36X78C')) {
-                        opt.style.backgroundColor = '#ff0000'; // Red for EDP36X78C
-                    } else if (modelLower.includes('EDP36X78F')) {
-                        opt.style.backgroundColor = '#ff0000'; // Red for EDP36X78F
-                    }
                     groupEl.appendChild(opt);
                 });
 

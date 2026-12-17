@@ -168,11 +168,11 @@ window.physicalDoorData = {
 ],
     "accessories": [
     {
-        "name": "Std Heated Air Vent 0.04",
+        "name": "Remove Std Heated Air Vent 0.04",
         "amps": -0.04
     },
     {
-        "name": "9\" LED Light 0.16",
+        "name": "Remove 9\" LED Light 0.16",
         "amps": -0.16
     },
     {
