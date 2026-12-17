@@ -203,18 +203,18 @@ window.physicalDoorData = {
         "name": "Panic Alarm 0.31",
         "amps": 0.31
     },
-    {
-        "name": "14 x 24 VP Unheated 0",
-        "amps": 0
-    },
+    // {
+    //     "name": "14 x 24 VP Unheated 0",
+    //     "amps": 0
+    // },
     {
         "name": "14 x 24 VP Heated Glass and Frame 0.86",
         "amps": 0.86
     },
-    {
-        "name": "14 x 14 VP Unheated 0",
-        "amps": 0   
-    },
+    // {
+    //     "name": "14 x 14 VP Unheated 0",
+    //     "amps": 0   
+    // },
     {
         "name": "14 x 14 VP Heated Glass and Frame 0.42",
         "amps": 0.42
