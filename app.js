@@ -262,6 +262,8 @@ function populateCalculatorUI() {
                         opt.style.backgroundColor = '#e0f2fe'; // Light blue
                     } else if (tempTypeLower.includes('cooler')) {
                         opt.style.backgroundColor = '#ffedd5'; // Light orange
+                    }else if (tempTypeLower.includes('common')) {
+                        opt.style.backgroundColor = '#ff0000'; // Red for Common
                     }
 
                     else if (modelLower.includes('EDP36X78C')) {

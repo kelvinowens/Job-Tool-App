@@ -2,162 +2,162 @@ window.physicalDoorData = {
     "doors": [
     {
         "model": "EDP26X59C",
-        "baseAmps": 0.15,
+        "baseAmps": 0.31,
         "tempType": "Cooler"
     },
     {
         "model": "EDP26X66C",
-        "baseAmps": 0.316,
+        "baseAmps": 0.32,
         "tempType": "Cooler"
     },
     {
         "model": "EDP30X66C",
-        "baseAmps": 0.17,
+        "baseAmps": 0.33,
         "tempType": "Cooler"
     },
     {
         "model": "EDP36X66C",
-        "baseAmps": 0.18,
+        "baseAmps": 0.34,
         "tempType": "Cooler"
     },
     {
         "model": "EDP26X59F",
-        "baseAmps": 0.26,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP26X66F",
-        "baseAmps": 0.30,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP30X66F",
-        "baseAmps": 0.32,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP36X66F",
-        "baseAmps": 0.36,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP26X78C",
-        "baseAmps": 0.19,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP30X78C",
-        "baseAmps": 0.20,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP36X78C",
-        "baseAmps": 0.21,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP42X78C",
-        "baseAmps": 0.23,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP48X78C",
-        "baseAmps": 0.24,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP54X78C",
-        "baseAmps": 0.27,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP60X78C",
-        "baseAmps": 0.27,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP26X78F",
-        "baseAmps": 0.37,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP30X78F",
-        "baseAmps": 0.39,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP36X78F",
-        "baseAmps": 0.42,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP42X78F",
-        "baseAmps": 0.47,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP48X78F",
-        "baseAmps": 0.51,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP54X78F",
-        "baseAmps": 0.57,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP60X78F",
-        "baseAmps": 0.57,
-        "tempType": "Freezer"
-    },
-    {
-        "model": "EDP36X84C",
-        "baseAmps": 0.22,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP42X84C",
-        "baseAmps": 0.72,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP48X84C",
-        "baseAmps": 0.74,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP54X84C",
-        "baseAmps": 0.76,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP60X84C",
-        "baseAmps": 0.76,
-        "tempType": "Cooler"
-    },
-    {
-        "model": "EDP36X84F",
         "baseAmps": 0.46,
         "tempType": "Freezer"
     },
     {
+        "model": "EDP26X66F",
+        "baseAmps": 0.50,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP30X66F",
+        "baseAmps": 0.52,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP36X66F",
+        "baseAmps": 0.56,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP26X78C",
+        "baseAmps": 0.35,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP30X78C",
+        "baseAmps": 0.36,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP36X78C",
+        "baseAmps": 0.37,
+        "tempType": "Common"
+    },
+    {
+        "model": "EDP42X78C",
+        "baseAmps": 0.39,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP48X78C",
+        "baseAmps": 0.40,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP54X78C",
+        "baseAmps": 0.43,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP60X78C",
+        "baseAmps": 0.43,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP26X78F",
+        "baseAmps": 0.57,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP30X78F",
+        "baseAmps": 0.59,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP36X78F",
+        "baseAmps": 0.62,
+        "tempType": "Common"
+    },
+    {
+        "model": "EDP42X78F",
+        "baseAmps": 0.67,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP48X78F",
+        "baseAmps": 0.71,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP54X78F",
+        "baseAmps": 0.77,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP60X78F",
+        "baseAmps": 0.77,
+        "tempType": "Freezer"
+    },
+    {
+        "model": "EDP36X84C",
+        "baseAmps": 0.38,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP42X84C",
+        "baseAmps": 0.88,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP48X84C",
+        "baseAmps": 0.90,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP54X84C",
+        "baseAmps": 0.92,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP60X84C",
+        "baseAmps": 0.92,
+        "tempType": "Cooler"
+    },
+    {
+        "model": "EDP36X84F",
+        "baseAmps": 0.66,
+        "tempType": "Freezer"
+    },
+    {
         "model": "EDP42X84F",
-        "baseAmps": 0.51,
+        "baseAmps": 0.71,
         "tempType": "Freezer"
     },
     {
         "model": "EDP48X84F",
-        "baseAmps": 0.57,
+        "baseAmps": 0.77,
         "tempType": "Freezer"
     },
     {
         "model": "EDP54X84F",
-        "baseAmps": 0.57,
+        "baseAmps": 0.77,
         "tempType": "Freezer"
     },
     {
         "model": "EDP60X84F",
-        "baseAmps": 0.61,
+        "baseAmps": 0.81,
         "tempType": "Freezer"
     },
     {
@@ -169,11 +169,11 @@ window.physicalDoorData = {
     "accessories": [
     {
         "name": "Std Heated Air Vent 0.04",
-        "amps": 0.04
+        "amps": -0.04
     },
     {
         "name": "9\" LED Light 0.16",
-        "amps": 0.16
+        "amps": -0.16
     },
     {
         "name": "24\" LED light 0.25",
