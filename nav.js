@@ -3,7 +3,7 @@
         // Standard navigation shown to everyone by default
         default: [
             { label: 'Uppercase Tool', href: 'uppercase.html' },
-            { label: 'Quick Notes', href: 'notes.html' }
+            { label: 'Door Calculator', href: 'door-calc.html' }
         ],
         // Expanded navigation for visitors using ?access=full
         full: [
