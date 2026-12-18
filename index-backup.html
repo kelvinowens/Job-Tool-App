@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Utility Hub - PDF Viewer</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+html, body { height: 100%; margin: 0; }
+textarea { resize: none; }
+</style>
+</head>
+
+<body class="bg-gray-100 h-screen flex flex-col">
+
+<!-- NAVBAR CONTAINER -->
+<div id="nav-container"></div>
+
+<!-- ================= PDF VIEWER ================= -->
+<div id="pdfViewer" class="flex flex-1 overflow-hidden">
+    <div id="sidebar" tabindex="0" class="w-1/3 bg-white border-r overflow-y-auto p-4">
+        <div class="flex justify-between items-center mb-3">
+            <h2 class="font-bold text-gray-600">PDF Files</h2>
+            <span id="fileCount" class="bg-gray-200 px-2 py-1 rounded-full text-xs">0 Files</span>
+        </div>
+        <div id="fileList">
+            <p class="text-gray-500">Load a PDF folder to begin.</p>
+        </div>
+    </div>
+    <div class="flex-1 bg-gray-50">
+        <div id="previewContainer" class="h-full flex items-center justify-center">
+            <p class="text-gray-400 text-lg">Select a PDF to preview.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Load Shared Navigation and Original Scripts -->
+<script src="nav.js"></script>
+<script>setActiveNav('index.html');</script>
+<script src="app.js"></script>
+
+</body>
+</html>
